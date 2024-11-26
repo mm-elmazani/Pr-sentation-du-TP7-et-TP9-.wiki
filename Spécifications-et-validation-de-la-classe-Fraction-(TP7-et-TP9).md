@@ -16,6 +16,6 @@ Réalisation des tests unitaires de la classe Fraction.
 
 ### Contenu
 1. Fichier Excel : le tableau Excel avec les valeurs de tests identifiées pour chaque méthode
-2. [tp9_test_unitaire.py](https://github.com/mm-elmazani/Pr-sentation-du-TP7-et-TP9-/blob/main/tp9_test_unitaire.py) : 
+2. [tp9_test_unitaire.py](https://github.com/mm-elmazani/Pr-sentation-du-TP7-et-TP9-/blob/main/tp9_test_unitaire.py) : le script de tests unitaires
 3. Coverage et [une analyse du coverage ](https://github.com/mm-elmazani/Pr-sentation-du-TP7-et-TP9-/blob/main/analyse%20du%20coverage.txt): Le code coverage calculé et une analyse de ce dernier, sous forme de texte
 4. Video du TP9 : une vidéo montrant l'exécution des tests et expliquant éventuellement le code coverage
