@@ -15,7 +15,7 @@ Implémentation d'une classe `Fraction` pour effectuer des opérations sur des f
 Réalisation des tests unitaires de la classe Fraction.
 
 ### Contenu
-1. fichier ecxel
-2. fichier tp9
-3. coverage
-4. video
+1. fichier ecxel : le tableau Excel avec les valeurs de tests identifiées pour chaque méthode
+2. fichier tp9 : 
+3. coverage et une analyse du coverage : Le code coverage calculé et une analyse de ce dernier, sous forme de texte
+4. video : 
